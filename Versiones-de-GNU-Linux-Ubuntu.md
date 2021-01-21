@@ -1,1 +1,0 @@
-#Versiones de Ubuntu
